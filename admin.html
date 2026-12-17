@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="{{APP_BASE_PATH}}/">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Manage the Dailo Art website.">
+  <title>Website studio — Dailo Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-page studio-page">
+  <a class="skip-link" href="admin.html#studio-main">Skip to website studio</a>
+  <section class="studio-login" id="admin-login" hidden aria-labelledby="admin-login-title">
+    <div class="studio-login-main">
+      <a class="wordmark studio-login-brand" href="index.html" aria-label="Dailo Art home"><span class="wordmark-mark" aria-hidden="true">D</span><span>DAILO<br>ART</span></a>
+      <div class="studio-login-card">
+        <p class="eyebrow">WEBSITE STUDIO</p>
+        <h1 id="admin-login-title">Welcome back<span class="heading-period">.</span></h1>
+        <p id="admin-login-help">Sign in to manage your gallery website and content.</p>
+        <form id="admin-login-form">
+          <label for="admin-username">Administrator ID</label>
+          <input id="admin-username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="100" required>
+          <label for="admin-password">Administrator password</label>
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+          <button class="button button-dark" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="admin-feedback" id="admin-login-feedback" role="status" aria-live="polite"></p>
+        <a class="studio-login-back" href="index.html"><span aria-hidden="true">←</span> Back to the gallery</a>
+      </div>
+      <span class="studio-login-footnote"><span aria-hidden="true">✦</span> Private access for gallery administrators</span>
+    </div>
+  </section>
+  <div class="studio-app" id="studio-app" hidden>
+    <button class="studio-menu-toggle" id="studio-menu-toggle" type="button" aria-expanded="false" aria-controls="studio-sidebar" aria-label="Show sidebar"><span></span><span></span><span></span></button>
+    <div class="studio-layout">
+      <aside class="studio-sidebar" id="studio-sidebar">
+        <div class="studio-sidebar-branding"><a class="wordmark studio-sidebar-brand" href="index.html"><span class="wordmark-mark" aria-hidden="true">D</span><span>DAILO<br>ART</span></a><span class="studio-sidebar-caption">Website studio</span></div>
+        <div class="studio-sidebar-actions">
+          <span class="admin-save-state" id="publish-status" role="status" aria-live="polite">All changes saved</span>
+          <button class="button button-dark" id="publish-button" type="button" aria-label="Publish changes">Publish <span aria-hidden="true">↗</span></button>
+          <a class="studio-preview-link" href="index.html" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="studio-sidebar-label">Manage website</p>
+        <nav class="studio-nav" id="studio-nav" aria-label="Website content sections">
+          <button type="button" data-section="overview" class="is-active"><span aria-hidden="true">⌂</span> Overview</button>
+          <button type="button" data-section="home"><span aria-hidden="true">✦</span> Homepage</button>
+          <button type="button" data-section="pages"><span aria-hidden="true">▤</span> Page text</button>
+          <button type="button" data-section="site"><span aria-hidden="true">◎</span> Gallery details</button>
+          <span class="studio-nav-label">Your content</span>
+          <button type="button" data-section="artworks"><span aria-hidden="true">▧</span> Artworks</button>
+          <button type="button" data-section="artists"><span aria-hidden="true">♙</span> Artists</button>
+          <button type="button" data-section="exhibitions"><span aria-hidden="true">▣</span> Exhibitions</button>
+          <button type="button" data-section="products"><span aria-hidden="true">◇</span> Shop</button>
+          <button type="button" data-section="reviews"><span aria-hidden="true">★</span> Google reviews</button>
+        </nav>
+        <button class="studio-logout-button" id="logout-button" type="button">Sign out</button>
+      </aside>
+      <main class="studio-main" id="studio-main">
+        <div class="studio-main-heading"><div><p class="eyebrow" id="studio-eyebrow">WEBSITE STUDIO</p><h1 id="studio-title">Overview<span class="heading-period">.</span></h1><p id="studio-description"></p></div><span class="studio-content-count" id="studio-count"></span></div>
+        <section id="studio-panel" aria-live="polite"></section>
+        <p class="admin-feedback studio-feedback" id="studio-feedback" role="status" aria-live="polite"></p>
+        <p class="studio-deployment-note">For public publishing, configure <code>ADMIN_USERNAME</code>, a strong <code>ADMIN_PASSWORD</code>, and persistent <code>CONTENT_FILE</code> storage.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

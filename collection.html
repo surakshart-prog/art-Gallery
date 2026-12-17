@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="{{APP_BASE_PATH}}/">
+  <meta name="description" content="Browse and filter the Dailo Art collection.">
+  <title>Collection — Dailo Art</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="collection.html#main">Skip to content</a>
+  <div id="site-topline"></div><div id="site-header"></div>
+  <main id="main" data-page="collection">
+    <section class="page-intro section-wrap"><p class="eyebrow" data-page-copy="collection.eyebrow">Find your point of view</p><h1><span data-page-copy="collection.title">The collection</span><span class="heading-period">.</span></h1><p data-page-copy="collection.description">Browse the works by medium or search for an artist, title, or year.</p></section>
+    <section class="section-wrap page-content">
+      <div class="collection-toolbar"><div class="filter-list" id="filter-list" role="group" aria-label="Filter artworks by medium"></div><label class="search-field"><span class="sr-only">Search the collection</span><span aria-hidden="true">⌕</span><input id="art-search" type="search" placeholder="Search works" autocomplete="off"></label></div>
+      <p class="results-count" id="results-count" aria-live="polite"></p><div class="artwork-grid" id="artwork-grid"></div><p class="empty-state" id="empty-state" hidden>No works match that search. Try another name or medium.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div><div id="site-overlays"></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

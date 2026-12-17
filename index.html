@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="{{APP_BASE_PATH}}/">
+  <meta name="theme-color" content="#642e30">
+  <meta name="description" content="Discover contemporary art, artists, exhibitions, and the gallery shop at Dailo Art in Kathmandu.">
+  <title>Dailo Art — A place to look a little closer</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="index.html#main">Skip to content</a>
+  <div id="site-topline"></div><div id="site-header"></div>
+  <main id="main" data-page="home">
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span id="home-eyebrow"></span></p>
+        <h1 id="home-title"></h1>
+        <p class="hero-description" id="home-description"></p>
+        <div class="hero-actions"><a class="button button-dark" href="collection.html">Explore the collection <span aria-hidden="true">↗</span></a><a class="text-link" href="visit.html">Plan your visit <span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-image" id="home-image" src="" alt="" fetchpriority="high">
+        <div class="hero-caption"><span>Currently on view</span><strong id="home-exhibition-title"></strong><span id="home-gallery-place">Dailo Art · Kathmandu</span></div>
+        <span class="hero-index" aria-hidden="true">01 / 04</span>
+      </div>
+      <a class="scroll-cue" href="#home-collection"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="google-reviews" id="google-reviews" hidden aria-labelledby="google-reviews-title">
+      <div class="section-wrap">
+        <div class="google-reviews-heading">
+          <div><p class="eyebrow" id="google-review-eyebrow">NOTES FROM OUR VISITORS</p><h2 id="google-reviews-title"><span id="google-review-title-text">Words from visitors</span><span class="heading-period">.</span></h2><p class="google-review-summary" id="google-review-summary"></p></div>
+          <div class="google-review-controls" id="google-review-controls" aria-label="Review carousel controls">
+            <button type="button" id="google-review-previous" aria-label="Previous reviews">←</button>
+            <button type="button" id="google-review-next" aria-label="Next reviews">→</button>
+            <button type="button" id="google-review-toggle-play" aria-label="Pause automatic reviews">Ⅱ</button>
+          </div>
+        </div>
+        <div class="google-review-track" id="google-review-track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Visitor reviews"></div>
+        <div class="google-review-footer">
+          <span class="google-review-counter"><strong id="google-review-current">01</strong><span> / </span><span id="google-review-total">01</span></span>
+          <div><span class="google-review-attribution" translate="no">Google Maps</span><a id="google-review-all-link" target="_blank" rel="noopener noreferrer">Read all reviews <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-preview section-wrap" id="home-collection" aria-labelledby="home-collection-title">
+      <div class="section-heading"><div><p class="eyebrow" data-page-copy="home.collectionEyebrow">Find your point of view</p><h2 id="home-collection-title"><span data-page-copy="home.collectionTitle">Selected works</span><span class="heading-period">.</span></h2></div><a class="text-link" href="collection.html">Explore the collection <span aria-hidden="true">→</span></a></div>
+      <div class="artwork-grid" id="home-artwork-grid"></div>
+    </section>
+
+    <section class="artist-section">
+      <div class="section-wrap"><div class="section-heading section-heading-light"><div><p class="eyebrow" data-page-copy="home.artistsEyebrow">The people behind the work</p><h2><span data-page-copy="home.artistsTitle">Meet the artists</span><span class="heading-period">.</span></h2></div><a class="text-link text-link-light" href="artists.html">All artists <span aria-hidden="true">→</span></a></div><div class="artist-grid" id="home-artist-grid"></div></div>
+    </section>
+
+    <section class="home-exhibitions section-wrap" aria-labelledby="home-exhibitions-title">
+      <div class="section-heading"><div><p class="eyebrow" data-page-copy="home.exhibitionsEyebrow">A reason to return</p><h2 id="home-exhibitions-title"><span data-page-copy="home.exhibitionsTitle">On view</span><span class="heading-period">.</span></h2></div><a class="text-link" href="exhibitions.html">All exhibitions <span aria-hidden="true">→</span></a></div>
+      <div id="home-exhibition"></div>
+    </section>
+
+    <section class="shop-section" aria-labelledby="home-shop-title"><div class="section-wrap"><div class="section-heading"><div><p class="eyebrow" data-page-copy="home.shopEyebrow">A little art to take home</p><h2 id="home-shop-title"><span data-page-copy="home.shopTitle">The gallery shop</span><span class="heading-period">.</span></h2></div><a class="text-link" href="shop.html">Visit the shop <span aria-hidden="true">→</span></a></div><div class="shop-grid" id="home-shop-grid"></div></div></section>
+
+    <section class="home-visit section-wrap"><div><p class="eyebrow" data-page-copy="home.visitEyebrow">Come as you are</p><h2><span data-page-copy="home.visitLineOne">Make a little</span><br><em data-page-copy="home.visitLineTwo">room for art.</em></h2><p data-page-copy="home.visitDescription">Dailo Art · Kathmandu, Nepal</p></div><div class="home-visit-actions"><a class="button button-dark" href="visit.html">Plan your visit <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <div id="site-footer"></div><div id="site-overlays"></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

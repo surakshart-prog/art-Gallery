@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="{{APP_BASE_PATH}}/">
+  <meta name="description" content="Plan your visit to Dailo Art in Kathmandu, Nepal.">
+  <title>Visit — Dailo Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="visit.html#main">Skip to content</a>
+  <div id="site-topline"></div><div id="site-header"></div>
+  <main id="main" data-page="visit">
+    <section class="page-intro section-wrap"><p class="eyebrow" data-page-copy="visit.eyebrow">Come as you are</p><h1><span data-page-copy="visit.title">Plan your visit</span><span class="heading-period">.</span></h1><p data-page-copy="visit.description">Wander through at your own pace. Stay for five minutes or the whole afternoon.</p></section>
+    <section class="visit-section visit-page-section">
+      <div class="visit-information">
+        <div class="visit-image-frame"><img id="visit-image" alt="" loading="eager"><span class="visit-image-caption"><strong id="visit-image-name">Dailo Art</strong><span id="visit-image-location">Kathmandu, Nepal</span></span></div>
+        <div class="visit-text">
+          <h2><span data-page-copy="visit.visitLineOne">Make a little</span><br><em data-page-copy="visit.visitLineTwo">room for art.</em></h2>
+          <div class="visit-details">
+            <div><span class="detail-icon" aria-hidden="true">⌖</span><p><strong data-page-copy="visit.locationLabel">Find us</strong><br><span id="visit-location"></span></p></div>
+            <div><span class="detail-icon" aria-hidden="true">◷</span><p><strong data-page-copy="visit.hoursLabel">Opening hours</strong><br><span data-page-copy="visit.openingHours">Check the Google listing for current hours and directions.</span></p></div>
+          </div>
+        </div>
+      </div>
+      <div class="booking-card"><p class="eyebrow" data-page-copy="visit.bookingEyebrow">A visit, made yours</p><h2 data-page-copy="visit.bookingTitle">Request a visit</h2><p class="booking-intro" data-page-copy="visit.bookingDescription">Share your preferred date and guest count. The gallery will receive your request, and you’ll get an email confirmation.</p><form id="booking-form"><label for="visitor-name">Your name</label><input id="visitor-name" name="name" type="text" autocomplete="name" placeholder="Name" required><label for="visitor-email">Email address</label><input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><div class="form-row"><div><label for="visit-date">Preferred date</label><input id="visit-date" name="date" type="date" required></div><div><label for="visit-guests">Guests</label><select id="visit-guests" name="guests"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select></div></div><button class="button button-dark button-full" type="submit">Send visit request <span aria-hidden="true">→</span></button><p class="form-feedback" id="booking-feedback" aria-live="polite"></p></form></div>
+    </section>
+    <section class="map-section" aria-labelledby="map-title"><div class="map-heading"><div><p class="eyebrow" data-page-copy="visit.mapEyebrow">Find your way here</p><h2 id="map-title"><span data-page-copy="visit.mapTitle">A little closer to art</span><span class="heading-period">.</span></h2><p class="map-intro">Find the gallery, plan your route, and come by when it suits you.</p></div><a class="button button-outline" id="map-link" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a></div><div class="map-frame" id="map-frame"></div><div class="map-caption"><span><strong id="map-location-name">Dailo Art</strong><small id="map-location-detail">Kathmandu, Nepal</small></span><a id="map-directions-link" target="_blank" rel="noopener noreferrer">Directions <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <div id="site-footer"></div><div id="site-overlays"></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

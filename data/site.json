@@ -1,0 +1,298 @@
+{
+  "site": {
+    "name": "Dailo Art",
+    "location": "Kathmandu, Nepal",
+    "tagline": "Contemporary art, open to everyone",
+    "currency": "NPR",
+    "contactEmail": "info@dailoart.com.np",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "tiktok": "",
+      "youtube": ""
+    },
+    "mapUrl": "https://www.google.com/maps?cid=718784850750891261",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.15364512455!2d85.29101677425423!3d27.712542025264064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19ff0bcb5da3%3A0x9f9a30372f064fd!2sdailoart!5e0!3m2!1sen!2snp!4v1797486596534!5m2!1sen!2snp"
+  },
+  "homepage": {
+    "hero": {
+      "eyebrow": "An independent art space",
+      "title": "A place to look",
+      "emphasis": "a little closer.",
+      "description": "Art opens up new ways of seeing. Find a moment of stillness, a new perspective, or simply something you love.",
+      "image": "uploads/328b0fa5e11477aa38d72c50.png",
+      "imageAlt": "A richly colored painting displayed in a gallery"
+    },
+    "reviewSection": {
+      "eyebrow": "NOTES FROM OUR VISITORS",
+      "title": "Words from visitors",
+      "autoplay": true,
+      "intervalSeconds": 6
+    },
+    "featuredArtworkIds": [
+      "study-in-blue",
+      "orchard-at-dusk",
+      "still-water",
+      "soft-geometry",
+      "long-afternoon",
+      "ways-of-seeing",
+      "place-to-begin",
+      "after-the-rain"
+    ]
+  },
+  "pages": {
+    "home": {
+      "collectionEyebrow": "Find your point of view",
+      "collectionTitle": "Selected works",
+      "artistsEyebrow": "The people behind the work",
+      "artistsTitle": "Meet the artists",
+      "exhibitionsEyebrow": "A reason to return",
+      "exhibitionsTitle": "On view",
+      "shopEyebrow": "A little art to take home",
+      "shopTitle": "The gallery shop",
+      "visitEyebrow": "Come as you are",
+      "visitLineOne": "Make a little",
+      "visitLineTwo": "room for art.",
+      "visitDescription": "Dailo Art - Kathmandu, Nepal"
+    },
+    "collection": {
+      "eyebrow": "Find your point of view",
+      "title": "The collection",
+      "description": "Browse the works by medium or search for an artist, title, or year."
+    },
+    "artists": {
+      "eyebrow": "The people behind the work",
+      "title": "Meet the artists",
+      "description": "Get to know the artists, their practices, and the ideas that shape their work."
+    },
+    "exhibitions": {
+      "eyebrow": "A reason to return",
+      "title": "Exhibitions",
+      "description": "Ideas, artists, and ways of seeing - brought together in the gallery."
+    },
+    "shop": {
+      "eyebrow": "A little art to take home",
+      "title": "The gallery shop",
+      "description": "Thoughtful things made with artists and picked to live well with you.",
+      "notice": "Your order request is emailed to the gallery. You’ll receive a confirmation, and the gallery will follow up to arrange payment and collection or delivery."
+    },
+    "visit": {
+      "eyebrow": "Come as you are",
+      "title": "Plan your visit",
+      "description": "Wander through at your own pace. Stay for five minutes or the whole afternoon.",
+      "visitLineOne": "Make a little",
+      "visitLineTwo": "room for art.",
+      "locationLabel": "Find us",
+      "hoursLabel": "Opening hours",
+      "openingHours": "Check the Google listing for current hours and directions.",
+      "bookingEyebrow": "A visit, made yours",
+      "bookingTitle": "Request a visit",
+      "bookingDescription": "Share your preferred date and guest count. The gallery will receive your request, and you’ll get an email confirmation.",
+      "mapEyebrow": "Find your way here",
+      "mapTitle": "A little closer to art"
+    }
+  },
+  "artworks": [
+    {
+      "id": "study-in-blue",
+      "title": "A Study in Blue",
+      "artist": "Elinor West",
+      "year": "2024",
+      "medium": "Painting",
+      "image": "uploads/16f34e5f71afbf9556bb5c19.png",
+      "alt": "Abstract artwork in layered blue tones",
+      "description": "Layered blues hold the quiet of a late afternoon. West builds color slowly, allowing small shifts in tone to become the subject."
+    },
+    {
+      "id": "orchard-at-dusk",
+      "title": "The Orchard at Dusk",
+      "artist": "Mateo Ruiz",
+      "year": "2023",
+      "medium": "Painting",
+      "image": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=900&q=82",
+      "alt": "Colorful painting in a gallery",
+      "description": "Ruiz returns to the landscape of his childhood in this tender, shifting view of an orchard just before nightfall."
+    },
+    {
+      "id": "still-water",
+      "title": "No. 04: Still Water",
+      "artist": "Hana Mori",
+      "year": "2025",
+      "medium": "Photography",
+      "image": "https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?auto=format&fit=crop&w=900&q=82",
+      "alt": "Framed artwork in a gallery",
+      "description": "A photograph from Mori's ongoing study of reflected light, where the edge between sky and water begins to disappear."
+    },
+    {
+      "id": "soft-geometry",
+      "title": "Soft Geometry",
+      "artist": "Amara Okafor",
+      "year": "2022",
+      "medium": "Sculpture",
+      "image": "https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=900&q=82",
+      "alt": "Sculptural artwork on display",
+      "description": "A small meditation on balance and touch, made from hand-finished stoneware and gathered fragments."
+    },
+    {
+      "id": "long-afternoon",
+      "title": "The Long Afternoon",
+      "artist": "Rosa Bellini",
+      "year": "2024",
+      "medium": "Printmaking",
+      "image": "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=82",
+      "alt": "Colorful abstract print",
+      "description": "Bellini's monotype layers familiar rooms with the warm, unhurried feeling of a summer afternoon."
+    },
+    {
+      "id": "ways-of-seeing",
+      "title": "Ways of Seeing",
+      "artist": "Jonah Park",
+      "year": "2021",
+      "medium": "Photography",
+      "image": "https://images.unsplash.com/photo-1577083288073-40892c0860a4?auto=format&fit=crop&w=900&q=82",
+      "alt": "Contemporary artwork displayed in a gallery",
+      "description": "Park uses the city's found patterns to look again at the line between order, chance, and everyday life."
+    },
+    {
+      "id": "place-to-begin",
+      "title": "A Place to Begin",
+      "artist": "Amara Okafor",
+      "year": "2025",
+      "medium": "Sculpture",
+      "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=82",
+      "alt": "Artwork in a softly lit gallery",
+      "description": "An open form with no fixed front or back, inviting every viewer to find their own way into the work."
+    },
+    {
+      "id": "after-the-rain",
+      "title": "After the Rain",
+      "artist": "Elinor West",
+      "year": "2023",
+      "medium": "Painting",
+      "image": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=900&q=82",
+      "alt": "Colorful painting detail",
+      "description": "The garden after rain: color loosens, edges blur, and the familiar becomes briefly new."
+    }
+  ],
+  "artists": [
+    {
+      "id": "elinor-west",
+      "name": "Elinor West",
+      "medium": "Painting",
+      "location": "London",
+      "image": "uploads/befc5ed7750c526c6639d92d.jpg",
+      "bio": "Elinor West paints the changing quality of light in places that feel lived in. Her practice begins with close observation and ends somewhere more abstract."
+    },
+    {
+      "id": "mateo-ruiz",
+      "name": "Mateo Ruiz",
+      "medium": "Painting",
+      "location": "Madrid",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=360&q=82",
+      "bio": "Mateo Ruiz brings memory and landscape together in richly layered paintings. He works between Madrid and the rural landscapes of his family home."
+    },
+    {
+      "id": "hana-mori",
+      "name": "Hana Mori",
+      "medium": "Photography",
+      "location": "Kyoto",
+      "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=360&q=82",
+      "bio": "Hana Mori's photographs are quiet studies of reflections, thresholds, and the fleeting moments when familiar things shift into view."
+    },
+    {
+      "id": "amara-okafor",
+      "name": "Amara Okafor",
+      "medium": "Sculpture",
+      "location": "Lagos",
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=360&q=82",
+      "bio": "Amara Okafor works with clay, found material, and the spaces between objects. Her sculptures invite a close, unhurried encounter."
+    },
+    {
+      "id": "rosa-bellini",
+      "name": "Rosa Bellini",
+      "medium": "Printmaking",
+      "location": "Rome",
+      "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=360&q=82",
+      "bio": "Rosa Bellini makes prints shaped by the domestic spaces and small rituals of daily life. Each image holds the trace of a hand-made process."
+    },
+    {
+      "id": "jonah-park",
+      "name": "Jonah Park",
+      "medium": "Photography",
+      "location": "Seoul",
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=360&q=82",
+      "bio": "Jonah Park looks for unexpected patterns in city life, making photographs that invite us to see the everyday from a different angle."
+    }
+  ],
+  "exhibitions": [
+    {
+      "id": "color-held-in-light",
+      "title": "Color, held in light.",
+      "date": "Featured exhibition",
+      "venue": "Dailo Art",
+      "image": "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1400&q=85",
+      "alt": "Colorful abstract artwork",
+      "description": "What happens when color becomes its own kind of language? A selection of artists invites us to slow down and notice the feeling inside a hue."
+    }
+  ],
+  "products": [
+    {
+      "id": "exhibition-book",
+      "name": "Color, held in light",
+      "detail": "Exhibition book - 96 pages",
+      "price": 2800,
+      "image": "uploads/dc2366da27ceb701642fb0d8.png",
+      "alt": "Art book"
+    },
+    {
+      "id": "studio-print",
+      "name": "A little blue",
+      "detail": "Limited edition print - A3",
+      "price": 4500,
+      "image": "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=82",
+      "alt": "Art print"
+    },
+    {
+      "id": "gallery-tote",
+      "name": "Gallery everyday tote",
+      "detail": "Organic cotton - Natural",
+      "price": 2200,
+      "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=82",
+      "alt": "Gallery tote bag"
+    },
+    {
+      "id": "postcard-set",
+      "name": "A closer look",
+      "detail": "Set of six art postcards",
+      "price": 1400,
+      "image": "https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?auto=format&fit=crop&w=900&q=82",
+      "alt": "Art postcard set"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-9af3c633-ec54-44a3-82a3-8563e81c938c",
+      "author": "Mahendra Kewat",
+      "rating": 5,
+      "text": "I recently purchased a portrait painting from Dailo Art, and I couldn’t be happier with the experience! The attention to detail, color accuracy, and artistic expression in the painting were beyond my expectations. The artist truly captured the essence of the subject, making it feel personal and unique.\n\nThe customer service was also excellent—communication was smooth, and they kept me updated throughout the process. The packaging was secure, and the painting arrived in perfect condition. If you're looking for high-quality, custom artwork, I highly recommend Dailo Art!"
+    },
+    {
+      "id": "review-0439ef98-202c-4830-ae5c-4201b072fa06",
+      "author": "UV",
+      "rating": 5,
+      "text": "I had a great experience working with Dailoart. Their service was prompt, professional, and exceeded our expectations. The quality of the product/service was outstanding, and the communication throughout the process was smooth. Highly recommend them for anyone looking for Mini canvas portrait painting!"
+    },
+    {
+      "id": "review-4ab74433-0738-48ab-8f99-90fecf3e589f",
+      "author": "Sapana Sapkota",
+      "rating": 5,
+      "text": "DailoArt is an amazing platform for unique and meaningful art pieces! I recently purchased a painting that perfectly captures the essence of nature and emotion. The quality is outstanding, and the website is easy to navigate. Highly recommend for anyone looking to add a personal touch to their space!"
+    },
+    {
+      "id": "review-298f1781-4360-47ed-88b5-0285a14ab123",
+      "author": "Umesh Paudel",
+      "rating": 5,
+      "text": "So Cool\nI met them on airplane from Shanghai to Kathmandu and we had a nice talk then I was requested to make my 3 baby’s paint and they did an awesome job within a short time.\nThanks Surekshya and your Dailo team."
+    }
+  ]
+}
